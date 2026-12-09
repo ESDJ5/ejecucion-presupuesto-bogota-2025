@@ -1,0 +1,21 @@
+﻿codigo,regla,resultado,detalle
+V01,Estructura: columnas esperadas presentes,OK,Las 13 columnas están presentes. Encabezado en la fila 5 de Excel; 104 filas de datos
+V02,Categorías sin errores tipográficos,CORREGIDO,'Administración Centrral' → 'Administración Central' (46 filas); 'INTEGRACION SOCIAL' → 'INTEGRACIÓN SOCIAL' (4 filas)
+V03,Entidad con formato 'código-nombre',OK,104 de 104 filas cumplen
+V04,Todas las entidades tienen sigla para gráficos,OK,45 de 45 entidades
+V05,Montos numéricos y completos,OK,"Sin vacíos en inicial, disponible, compromisos ni giros"
+V06,Porcentajes almacenados como número,CORREGIDO,"Celdas con texto: '0%' en % Compromisos (0230-UNIVERSIDAD DISTRITAL, Servicio de la deuda, fila 103). Se dejan vacías y el % se recalcula desde los montos"
+V07,"Una sola vigencia (2025), un plan de gobierno y precios corrientes",OK,Vigencia 2025; plan Carlos Galán 2024-2027; precios corrientes
+V08,Llave única: entidad + tipo de gasto,OK,0 duplicados en 104 filas
+V09,Sin montos negativos,OK,0 valores negativos
+V10,Compromisos ≤ presupuesto disponible,OK,0 filas incumplen
+V11,Giros ≤ compromisos,OK,0 filas incumplen
+V12,'% Compromisos' reportado = recalculado (montos / presupuesto disponible),OK,Diferencia máxima de 0 en 94 filas comparables. En las 10 filas sin presupuesto la fuente pone 0 y el recálculo deja vacío
+V13,'% Giros' reportado = recalculado (montos / presupuesto disponible),OK,Diferencia máxima de 0 en 94 filas comparables. En las 10 filas sin presupuesto la fuente pone 0 y el recálculo deja vacío
+V14,Porcentajes entre 0 y 100 %,OK,0 fuera de rango
+V15,Cada entidad pertenece a un solo sector y un solo tipo de centro gestor,OK,Sin inconsistencias
+V16,Registros sin apropiación en 2025 (todos los montos en cero),INFORMATIVO,10 registros. Son datos válidos de la fuente y se muestran con la notación «s. a.» (sin apropiación): SDDE – Transferencias; SDP – Transferencias; IDU – Servicio de la deuda; IDRD – Servicio de la deuda; FVS – Funcionamiento; FVS – Servicio de la deuda; FVS – Inversión directa; IDT – Transferencias; UAECD – Transferencias; U. Distrital – Servicio de la deuda. El Fondo de Vigilancia y Seguridad (0217) fue suprimido por el Acuerdo 637 de 2016 y está en liquidación desde el Decreto 409 de 2016; no figura en el Decreto 470 de 2024
+V17,Cobertura,INFORMATIVO,"45 entidades, 17 sectores, 4 tipos de gasto, 4 tipos de centro gestor; entidades según cuántos tipos de gasto tienen: 2 con 1, 30 con 2, 10 con 3, 3 con 4"
+V18,Variación inicial → disponible mayor a ±25 % (casos que se cruzan con actos administrativos),INFORMATIVO,SDH – Funcionamiento: -29%; FFDS – Funcionamiento: -27%; FUGA – Inversión directa: +26%; U. Distrital – Inversión directa: +143%. El cruce con el Decreto 681 de 2025 está en reportes/conciliacion_decreto_681.csv
+V19,Cifras de control: la limpieza no cambia ningún total,OK,Diferencia de 0 pesos. inicial: 38.432.743.135.000; disponible: 37.378.727.473.231; compromisos: 36.256.806.567.934; giros: 32.766.113.148.936
+V20,Cada entidad tiene su nombre oficial verificado,OK,"45 de 45 entidades. Fuente: Decreto 470 de 2024; para el FVS, Decreto 409 de 2016"

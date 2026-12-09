@@ -1,4 +1,5 @@
-# ejecucion-presupuesto-bogota-2025
+# Ejecución del Presupuesto Anual de Bogotá · cierre 2025
+
 Prueba técnica para la Subdirección de Gestión de la Información Presupuestal (Dirección Distrital de Presupuesto, SDH).
 Autor: Edward Steven Daza Jiménez.
 
@@ -53,4 +54,3 @@ Desarrollados en `nota_tecnica.pdf`:
 1. Se comprometió el 97,0 % del disponible y se giró el 87,7 %. Quedan $3,49 billones sin girar, el 96 % en inversión directa.
 2. Cinco entidades concentran el 65 % de lo no girado; solo el IDU tiene el 31,8 %.
 3. Entre el presupuesto inicial y los compromisos quedaron $2,18 billones sin ejecutar: $1,05 billones por reducción neta y $1,12 billones que caducaron sin comprometerse.
-
